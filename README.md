@@ -36,10 +36,8 @@ Focado em otimização de operações, redução de custos e sustentabilidade, c
 ### 📬 Contato
 <div style="display: inline_block"><br>
  </div>
- <a href="https://https://www.linkedin.com/in/charlles-nixon-b3105464" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href = "mailto:charllesnixon@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> </div>
-
-
+ <a href="https://www.linkedin.com/in/charlles-nixon-b3105464" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 
 
           
